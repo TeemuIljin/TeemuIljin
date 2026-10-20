@@ -23,7 +23,7 @@ I am a Master's Computer Science student specializing in AI workflows and full-s
 | Company | Position | Duration |
 | :--- | :--- | :--- |
 | **Microsoft** | Solution Engineer Intern | Aug 2026 – Present |
-| **SME Careers** | Data Trainer | Sep 2025 – Present |
+| **SME Careers** | Data Trainer | Sep 2025 – Aug 2026 |
 | **Scale AI** | Software Engineer | Nov 2024 – May 2025 |
 
 ###  Professional Highlights
