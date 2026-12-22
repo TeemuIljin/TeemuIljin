@@ -1,54 +1,53 @@
 <div align="center">
 
 # Teemu Iljin
-### Software Engineer | Helsinki, Finland
+
+**Solution Engineering at Microsoft | Full-Stack Software Development | AI Agents**
+
+Helsinki, Finland · [Portfolio and CV](https://teemuiljin.com) · [LinkedIn](https://linkedin.com/in/teemu-iljin)
 
 </div>
 
+## About me
 
-##  About Me
+I'm a Solution Engineer Intern at Microsoft and an MSc Computer Science student focused on full-stack development and generative AI (GenAI). I build LLM-powered applications and AI agents, with experience in retrieval-augmented generation (RAG) and LLM evaluation, and translate customer requirements into practical technical solutions.
 
-I am a Master's Computer Science student specializing in AI workflows and full-stack development. I focus on building scalable software and high-quality datasets for machine learning models using Python, Django, and React.
+I'm particularly interested in the intersection of software engineering, agentic AI, and customer-facing technical consulting.
 
-* **Current Focus:** Developing enterprise-grade AI and cloud solutions.
-* **Research:** Authored a thesis on the ethical governance impact of the EU AI Act on SMEs.
-* **Languages:** Native in Finnish and English; fluent in Swedish and German.
+## Selected projects
 
-##  Learning & Knowledge
+- **[AI Demand Flow](https://teemuiljin.com/projects/ai-idea-prioritisation)** — Full-stack AI-assisted idea intake and prioritisation using Next.js, TypeScript, PostgreSQL and the Claude API. Agent tool calling, semantic vector search, deterministic value scoring, observability and 34 unit/integration tests plus Playwright end-to-end testing.
+- **[Workflow Automation Platform](https://teemuiljin.com/projects/workflow-automation)** — Multi-tenant SaaS with a Java/Spring Boot backend, React frontend, REST integrations, Spring Security, role-based access control, JUnit tests, Docker and Kubernetes.
 
-*  Currently mastering **Microsoft Copilot Studio** and **Advanced Distributed Systems**.
+The links lead to public case studies and architecture descriptions.
 
-##  Work Experience
+## Experience
 
 | Company | Position | Duration |
 | :--- | :--- | :--- |
-| **Microsoft** | Solution Engineer Intern | Aug 2026 – Present |
-| **SME Careers** | Data Trainer | Sep 2025 – Aug 2026 |
+| **Microsoft** | Solution Engineer Intern | Sep 2026 – Present (10-month internship) |
+| **Mercor Intelligence** | Software Expert | Mar 2026 – Sep 2026 |
+| **SME Careers** | Data Trainer | Oct 2025 – Mar 2026 |
+| **Outlier** | Freelance Software Developer | Jul 2025 – Oct 2025 |
 | **Scale AI** | Software Engineer | Nov 2024 – May 2025 |
 
-###  Professional Highlights
+- **Microsoft:** End-to-end technical demos and solution architecture documentation for enterprise AI agents, MCP tools, API integrations and workflow automation using Copilot Studio, Power Platform, Dataverse and Azure; customer requirements analysis and solution design.
+- **AI evaluation and software engineering:** LLM coding evaluations, automated data quality assurance, SQL indexing, cloud data synchronisation, and code review.
+- **Scale AI:** Scaled the Finnish AI localisation program from 5 to 100 active users (20x) over seven months; contributed to 95% dataset accuracy.
 
-**Microsoft**
-* Focusing on enterprise-grade AI implementation and cloud architecture solutions.
+## Technical skills
 
-**SME Careers**
-* Developed Python scripts to fine-tune machine learning models for production accuracy.
-* Engineered automated data preprocessing pipelines to reduce model ingestion time.
+- **Software development:** TypeScript, JavaScript, Python, Java, C#, C++, React, Next.js, Node.js, Spring Boot, Django
+- **AI engineering:** AI agents, LLM evaluation, RAG, MCP (Model Context Protocol), tool calling, Claude API, RLHF, prompt engineering
+- **Data & APIs:** SQL, PostgreSQL, SQL indexing, database design, REST APIs, WebSockets, JWT
+- **Microsoft & DevOps:** Dynamics 365, Dataverse, Power Platform, Copilot Studio, Azure, AWS, Docker, Kubernetes, GitHub Actions, CI/CD
 
-**Scale AI**
-* Led Finnish localization, increasing regional platform adoption by over 1,000%.
-* Maintained 95% dataset accuracy while streamlining annotation workflows.
+## Education
 
-##  Education
+- **MSc, Computer Science — University of Jyväskylä:** Mar 2026 – Expected Nov 2027; GPA 4.5/5. Master's thesis (in progress): *Design Principles for Low-Code AI Agents in Knowledge-Intensive Decision Support: The Case of EU AI Act Risk Classification*.
+- **BSc, Computer Science — University of Jyväskylä:** Aug 2023 – Mar 2026; GPA 4.0/5. Thesis: *The Impact of the EU Artificial Intelligence Act on SMEs: An Ethical Governance Perspective*.
 
-* **Master of Science in Computer Science** | University of Jyväskylä | 2026 – 2028
-* **Bachelor of Science in Computer Science** | University of Jyväskylä | 2023 – 2026 (GPA: 4.0/5.0)
-
----
-
-##  Skills & Technologies
-
-![Skills](https://skillicons.dev/icons?i=py,js,cs,java,django,react,dotnet,nodejs,aws,azure,docker,git,linux,postgres,mysql,mongodb)
+**Languages:** Finnish (native), English (native), Swedish (advanced), German (advanced).
 
 ---
 
@@ -74,15 +73,9 @@ I am a Master's Computer Science student specializing in AI workflows and full-s
 
 ---
 
-##  Connect with Me
+## Connect with me
 
-*  **Email:** teemu.iljin@gmail.com
-*  **LinkedIn:** [linkedin.com/in/teemu-iljin](https://linkedin.com/in/teemu-iljin)
-*  **LeetCode:** [leetcode.com/TeemuIljin](https://leetcode.com/TeemuIljin)
-
-<div align="center">
-
-###  "Code is like humor. When you have to explain it, it's bad."
-
-
-</div>
+- [Portfolio and CV](https://teemuiljin.com)
+- [LinkedIn](https://linkedin.com/in/teemu-iljin)
+- [LeetCode](https://leetcode.com/TeemuIljin)
+- Email: teemu.iljin@gmail.com
